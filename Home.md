@@ -9,7 +9,7 @@ Documentation technique du dépôt cloud-pi-native/console. La documentation uti
 
 ## Développement
 
-- [Développement](Developpement) — Toolchain, cycle de développement, portes de qualité, règles de test.
+- [Développement](Développement) — Toolchain, cycle de développement, portes de qualité, règles de test.
 - [Plugins](Plugins) — Cycle de vie des plugins et des hooks.
 - [Tests de bout en bout](Tests-e2e) — Playwright, parcours couverts, cadence.
 
